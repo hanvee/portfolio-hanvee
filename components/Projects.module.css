@@ -92,9 +92,9 @@
 }
 
 .ai .bg {
-  background-image: url(/assets/aivideo.jpg);
-  background-position: 108% 33%;
-  background-size: 120% auto;
+  background-image: url(/assets/noma-atlas-scene.jpg);
+  background-position: 100% 50%;
+  background-size: cover;
 }
 
 .ai .bg::after {

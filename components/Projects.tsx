@@ -183,7 +183,7 @@ export function Projects() {
                   ))}
                   {project.status ? <span className={styles.status}>{project.status}</span> : null}
                 </div>
-                <h3 className={`${styles.name} ${project.title.length > 12 ? styles.nameLong : ""}`}>
+                <h3 className={`${styles.name} ${project.title.length > 9 ? styles.nameLong : ""}`}>
                   {project.title}
                 </h3>
                 <p className={styles.pitch}>{project.pitch}</p>
